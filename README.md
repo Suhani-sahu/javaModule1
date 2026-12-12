@@ -1,4 +1,4 @@
-# javaModule1
+# javaModules
 # Student Management System
 
 A console-based Java application to add, view, search, edit and delete student records. Records are saved to a text file.
